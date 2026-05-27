@@ -1,0 +1,5 @@
+E:\Dotnet\console\Word2XML\Word2XML\Word2XML\bin\Debug\Word2XML.exe
+E:\Dotnet\console\Word2XML\Word2XML\Word2XML\bin\Debug\Word2XML.pdb
+E:\Dotnet\console\Word2XML\Word2XML\Word2XML\bin\Debug\DotNetZip.dll
+E:\Dotnet\console\Word2XML\Word2XML\Word2XML\obj\x86\Debug\Word2XML.exe
+E:\Dotnet\console\Word2XML\Word2XML\Word2XML\obj\x86\Debug\Word2XML.pdb
